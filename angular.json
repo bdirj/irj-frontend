@@ -24,7 +24,7 @@
               "src/favicon.ico",
               "src/assets",
               {
-                "glob": "config.json.example",
+                "glob": "config.json",
                 "input": "src/config",
                 "output": "./config"
              }
